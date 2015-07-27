@@ -1,8 +1,16 @@
-# Cameo Wiki
+# Developer's guide
 
-## Developer's guide
+## Tools
 
-### Logging
+We highly recommend [PyCharm](https://www.jetbrains.com/pycharm/) for developing cameo.
+
+## Styleguide
+
+Cameo code pretty much follows [PEP8](https://www.python.org/dev/peps/pep-0008/). Lines with > 72 character are ok though. It is safe to use PyCharm code reformatting feature for keeping things tidy and PEP8 conform. We also recommend enabling code reformatting in the commit menu (see screenshot below).
+
+![PyCharm reformatting option](https://www.dropbox.com/s/gnx6yvn2b6ci0jv/Screenshot%202015-07-27%2017.14.33.png?dl=1)
+
+## Logging
 
 This is the preferred way of logging in cameo:
 
