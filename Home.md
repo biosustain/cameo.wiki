@@ -33,6 +33,10 @@ All files should declare utf-8 coding and include license information in the hea
     # See the License for the specific language governing permissions and
     # limitations under the License.
 
+## Unit testing
+
+Cameo uses mostly `unittest.TestCase` to define test cases and [nose](https://nose.readthedocs.org/en/latest/) as test runner. PyCharm makes developing unit tests very easy. For example, you can use the context menu to run individual tests. This behavior doesn't function though if a test is part of base class. In this case just temporarily put the test under the inheriting class and move it back to the base class when done.
+
 ## Logging
 
 This is the preferred way of logging in cameo:
