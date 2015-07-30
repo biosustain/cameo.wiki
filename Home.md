@@ -14,6 +14,25 @@ Cameo code pretty much follows [PEP8](https://www.python.org/dev/peps/pep-0008/)
 
 Cameo docstrings follow [numpy's docstring convention](https://github.com/numpy/numpy/blob/master/doc/HOWTO_DOCUMENT.rst.txt) because they're human readable (unlike ReStructuredText). Documentation generated with sphinx automatically generates ReStructuredText using the [napoleon](https://pypi.python.org/pypi/sphinxcontrib-napoleon) extension. 
 
+## File headers
+
+All files should declare utf-8 coding and include license information in the header. The following template should be used
+
+    # -*- coding: utf-8 -*-
+    # Copyright 2014 Novo Nordisk Foundation Center for Biosustainability, DTU.
+    #
+    # Licensed under the Apache License, Version 2.0 (the "License");
+    # you may not use this file except in compliance with the License.
+    # You may obtain a copy of the License at
+    #
+    #     http://www.apache.org/licenses/LICENSE-2.0
+    #
+    # Unless required by applicable law or agreed to in writing, software
+    # distributed under the License is distributed on an "AS IS" BASIS,
+    # WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    # See the License for the specific language governing permissions and
+    # limitations under the License.
+
 ## Logging
 
 This is the preferred way of logging in cameo:
