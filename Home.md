@@ -33,4 +33,4 @@ or
 
     logger = logging.getLogger('cameo.strain_design.pathway_prediction')
 
-if you want to restrict logging to particular module.
+if you want to restrict logging to a particular module.
