@@ -16,7 +16,7 @@ Cameo docstrings follow [numpy's docstring convention](https://github.com/numpy/
 
 ## File headers
 
-All files should declare utf-8 coding and include license information in the header. The following template should be used
+All files should declare utf-8 coding and include license information in the header. The following template should be used.
 
     # -*- coding: utf-8 -*-
     # Copyright 2014 Novo Nordisk Foundation Center for Biosustainability, DTU.
