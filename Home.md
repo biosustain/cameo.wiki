@@ -53,3 +53,23 @@ or
     logger = logging.getLogger('cameo.strain_design.pathway_prediction')
 
 if you want to restrict logging to a particular module.
+
+## Profiling code
+
+Bottlenecks in code execution can be determined using IPython's `prun`.
+
+    %prun -s cumtime function()
+
+or
+
+    %%prun -s cumtime
+    function()
+
+Cameo also provides a utility function for measuring the execution time of code blocks.
+
+    from cameo.util import Timer
+    with Timer('Some label ...'):
+        function_x()
+        function_y()
+        ...
+
